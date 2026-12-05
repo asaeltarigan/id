@@ -24,3 +24,10 @@ author_profile: true
   <li><strong>Research Methodology</strong> dan <strong>Final Year Project Preparation (B2030)</strong>: metodologi penelitian dan persiapan tugas akhir.</li>
   <li>Mata kuliah lain yang pernah diampu: Struktur Data (dalam C), Computer Vision, Data Mining (termasuk Global Class), Code Reengineering, dan Foundations of AI.</li>
 </ul>
+
+<h2 class="teaching-section">Pengajaran industri: PPTI BCA</h2>
+<p class="teaching-section-note">Pengajar penuh satu semester di PPTI BCA (BCA Learning Institute, PT Bank Central Asia Tbk), program pendidikan teknologi informasi non-gelar selama 30 bulan untuk lulusan SMA/SMK.</p>
+<ul class="taught-list">
+  <li><strong>Struktur Data</strong>: mata kuliah satu semester penuh, kelas industri.</li>
+  <li><strong>Kecerdasan Buatan</strong>: mata kuliah satu semester penuh, kelas industri.</li>
+</ul>
