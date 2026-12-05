@@ -11,6 +11,10 @@ author_profile: true
 
 {% include cv-timeline.html %}
 
+Layanan dan kepanitiaan
+=======================
+* Juri (adjudicator), **BINUS Robotics Cup 2026**, Maker Innovation Space (MIS), BINUS University
+
 Keahlian
 ========
 * Python, SQLite, Bash
