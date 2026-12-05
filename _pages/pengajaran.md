@@ -26,8 +26,9 @@ author_profile: true
 </ul>
 
 <h2 class="teaching-section">Pengajaran industri: PPTI BCA</h2>
-<p class="teaching-section-note">Pengajar penuh satu semester di PPTI BCA (BCA Learning Institute, PT Bank Central Asia Tbk), program pendidikan teknologi informasi non-gelar selama 30 bulan untuk lulusan SMA/SMK.</p>
+<p class="teaching-section-note">Pengajar di PPTI BCA, program pendidikan teknologi informasi bergelar milik PT Bank Central Asia Tbk (BCA).</p>
 <ul class="taught-list">
-  <li><strong>Struktur Data</strong>: mata kuliah satu semester penuh, kelas industri.</li>
-  <li><strong>Kecerdasan Buatan</strong>: mata kuliah satu semester penuh, kelas industri.</li>
+  <li><strong>Struktur Data</strong>: mata kuliah satu semester penuh.</li>
+  <li><strong>Kecerdasan Buatan</strong>: mata kuliah satu semester penuh.</li>
+  <li><strong>Data Mining</strong>: 14 sesi dengan RStudio dan RapidMiner untuk 105 mahasiswa penerima beasiswa.</li>
 </ul>
