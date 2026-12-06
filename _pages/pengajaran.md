@@ -36,6 +36,5 @@ author_profile: true
   <ul class="bca-list">
     <li><strong>Struktur Data</strong><span>Diampu dalam bahasa C, sebagai pengembangan dari mata kuliah Algorithm and Programming di BINUS.</span></li>
     <li><strong>Kecerdasan Buatan</strong><span>Mata kuliah satu semester penuh dalam kurikulum teknologi informasi program ini.</span></li>
-    <li><strong>Data Mining</strong><span>14 sesi dengan RStudio dan RapidMiner untuk 105 mahasiswa penerima beasiswa.</span></li>
   </ul>
 </div>
