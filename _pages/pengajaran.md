@@ -31,7 +31,7 @@ author_profile: true
   <div class="bca-card__head">
     <span class="bca-card__co">PT Bank Central Asia Tbk (BCA)</span>
     <h3 class="bca-card__role">Program Pendidikan Teknik Informatika (PPTI)</h3>
-    <span class="bca-card__when">2026</span>
+    <span class="bca-card__when">2025 &ndash; 2026</span>
   </div>
   <ul class="bca-list">
     <li><strong>Struktur Data</strong><span>Diampu dalam bahasa C, sebagai pengembangan dari mata kuliah Algorithm and Programming di BINUS.</span></li>
