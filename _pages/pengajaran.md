@@ -26,9 +26,16 @@ author_profile: true
 </ul>
 
 <h2 class="teaching-section">Pengajaran industri: PPTI BCA</h2>
-<p class="teaching-section-note">Pengajar di PPTI BCA, program pendidikan teknologi informasi bergelar milik PT Bank Central Asia Tbk (BCA).</p>
-<ul class="taught-list">
-  <li><strong>Struktur Data</strong>: mata kuliah satu semester penuh.</li>
-  <li><strong>Kecerdasan Buatan</strong>: mata kuliah satu semester penuh.</li>
-  <li><strong>Data Mining</strong>: 14 sesi dengan RStudio dan RapidMiner untuk 105 mahasiswa penerima beasiswa.</li>
-</ul>
+
+<div class="bca-card">
+  <div class="bca-card__head">
+    <span class="bca-card__co">PT Bank Central Asia Tbk (BCA)</span>
+    <h3 class="bca-card__role">Pengajar, PPTI BCA</h3>
+    <span class="bca-card__when">2026</span>
+  </div>
+  <ul class="bca-list">
+    <li><strong>Struktur Data</strong><span>Diampu dalam bahasa C, sebagai pengembangan dari mata kuliah Algorithm and Programming di BINUS.</span></li>
+    <li><strong>Kecerdasan Buatan</strong><span>Mata kuliah satu semester penuh dalam kurikulum teknologi informasi program ini.</span></li>
+    <li><strong>Data Mining</strong><span>14 sesi dengan RStudio dan RapidMiner untuk 105 mahasiswa penerima beasiswa.</span></li>
+  </ul>
+</div>
