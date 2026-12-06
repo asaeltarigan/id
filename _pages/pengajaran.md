@@ -25,12 +25,12 @@ author_profile: true
   <li>Mata kuliah lain yang pernah diampu: Struktur Data (dalam C), Computer Vision, Data Mining (termasuk Global Class), Code Reengineering, dan Foundations of AI.</li>
 </ul>
 
-<h2 class="teaching-section">Pengajaran industri: PPTI BCA</h2>
+<h2 class="teaching-section">Instruktur Industri</h2>
 
 <div class="bca-card">
   <div class="bca-card__head">
     <span class="bca-card__co">PT Bank Central Asia Tbk (BCA)</span>
-    <h3 class="bca-card__role">Instruktur Industri, Program Pendidikan Teknik Informatika (PPTI)</h3>
+    <h3 class="bca-card__role">Program Pendidikan Teknik Informatika (PPTI)</h3>
     <span class="bca-card__when">2026</span>
   </div>
   <ul class="bca-list">
