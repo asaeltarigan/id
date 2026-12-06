@@ -30,7 +30,7 @@ author_profile: true
 <div class="bca-card">
   <div class="bca-card__head">
     <span class="bca-card__co">PT Bank Central Asia Tbk (BCA)</span>
-    <h3 class="bca-card__role">Pengajar, PPTI BCA</h3>
+    <h3 class="bca-card__role">Instruktur Industri, PPTI BCA</h3>
     <span class="bca-card__when">2026</span>
   </div>
   <ul class="bca-list">
