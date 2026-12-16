@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "id-ID"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Gabriel Asael Tarigan | Dosen Artificial Intelligence & Ilmu Komputer"
+title                    : "Gabriel Asael Tarigan" # site name for <title> suffix, feed, manifest; homepage keeps its long seo_title
 masthead_title           : "Gabriel Asael Tarigan | AI & CS" # bentuk pendek untuk bilah atas
 title_separator          : "-"
 name                     : &name "Gabriel Asael Tarigan"

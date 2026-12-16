@@ -2,6 +2,7 @@
 layout: single
 title: "Publikasi"
 permalink: /publikasi/
+description: "Artikel jurnal, makalah konferensi, karya yang telah diterima, preprints, dan proyek mahasiswa bimbingan Gabriel Asael Tarigan."
 author_profile: true
 ---
 

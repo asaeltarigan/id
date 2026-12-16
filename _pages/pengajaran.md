@@ -2,6 +2,7 @@
 layout: single
 title: "Pengajaran"
 permalink: /pengajaran/
+description: "Kursus yang dirancang dan diajarkan Gabriel Asael Tarigan di School of Computer Science BINUS University, serta pengajaran industri di program PPTI PT Bank Central Asia Tbk."
 author_profile: true
 ---
 

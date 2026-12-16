@@ -2,6 +2,7 @@
 layout: single
 title: "Pengabdian Masyarakat"
 permalink: /pengabdian-masyarakat/
+description: "Workshop, pelatihan, dan mentoring literasi AI dan pemrograman yang disampaikan Gabriel Asael Tarigan untuk sekolah, komunitas, dan mitra."
 author_profile: true
 ---
 

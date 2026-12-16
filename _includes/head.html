@@ -19,7 +19,9 @@
       "@type": "WebSite",
       "@id": "{{ site_url }}/#website",
       "url": "{{ site_url }}/",
-      "name": "Gabriel Asael Tarigan | Dosen dan Peneliti di BINUS University",
+      "name": "Gabriel Asael Tarigan",
+      "alternateName": ["Gabriel Asael Tarigan | Dosen AI & Ilmu Komputer"],
+      "inLanguage": "id",
       "publisher": { "@id": "{{ site_url }}/#person" }
     },
     {
@@ -39,6 +41,8 @@
       "familyName": "Tarigan",
       "honorificSuffix": "S.Kom., M.Kom.",
       "jobTitle": "Dosen AI (Artificial Intelligence) di BINUS University",
+      "description": "{{ site.description }}",
+      "image": "{{ site_url }}/images/profile.jpg",
       "worksFor": {
         "@type": "EducationalOrganization",
         "name": "BINUS University",
@@ -51,6 +55,12 @@
           "name": "BINUS University",
           "alternateName": "Universitas Bina Nusantara",
           "url": "https://binus.ac.id/"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "Soegijapranata Catholic University",
+          "alternateName": "Universitas Katolik Soegijapranata",
+          "url": "https://www.unika.ac.id/"
         }
       ],
       "knowsLanguage": ["id", "en"],
@@ -91,6 +101,9 @@
 <link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="application-name" content="Gabriel Asael Tarigan">
+<meta name="apple-mobile-web-app-title" content="Gabriel Asael Tarigan">
+<meta name="author" content="Gabriel Asael Tarigan">
 
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
@@ -101,4 +114,4 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
-<link rel="stylesheet" href="{{ base_path }}/assets/css/custom.css?v=75">
+<link rel="stylesheet" href="{{ base_path }}/assets/css/custom.css?v=76">

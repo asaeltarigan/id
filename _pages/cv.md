@@ -2,6 +2,7 @@
 layout: single
 title: "CV"
 permalink: /cv/
+description: "CV lengkap Gabriel Asael Tarigan: pendidikan, jabatan akademik, publikasi, pengajaran, pengabdian, penghargaan, dan keterampilan teknis."
 author_profile: true
 ---
 

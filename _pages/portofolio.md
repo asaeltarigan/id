@@ -2,6 +2,7 @@
 layout: single
 title: "Portofolio"
 permalink: /portofolio/
+description: "Sistem yang dibangun dan dijalankan Gabriel Asael Tarigan: platform kompetisi, portal pengajaran, visualisasi interaktif, dan proyek machine learning terapan."
 author_profile: true
 ---
 
